@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# 👋 Hey, I’m Annika!
+# I’m Annika!
 **Game Developer • Designer • Interactive Experience Builder**
 
 I create things you can **play, explore, and interact with**.
